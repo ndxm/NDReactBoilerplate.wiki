@@ -1,1 +1,5 @@
-Welcome to the NDReactBoilerplate wiki!
+####  config.json is the file for some  specify configuration
+
+    "host": "intelli-questions.dev.web.nd",
+    "uc_uri": "http://101uccenter.beta.web.sdp.101.com/v0.93",
+    "realm": "intelli-questions"
